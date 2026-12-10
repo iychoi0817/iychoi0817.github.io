@@ -1,7 +1,7 @@
 # Setup
-title: Not Pure Poole
-description: A simple, beautiful, and powerful Jekyll theme for blogs
-url: https://vszhub.github.io
+title: iychoi0817
+description: "iychoi blog test"  # 블로그 한 줄 소개
+url: https://iychoi0817.github.io
 avatar: /avatar.jpeg
 paginate: 5
 permalink: pretty
@@ -28,16 +28,15 @@ exclude:
   - not-pure-poole.gemspec
 
 # Optimize Jekyl SEO Tag
-twitter:
-  username: vszhub
-  card: summary
-logo: logo.png
+# twitter:
+#   username: your-twitter-id
+#   card: summary
+# logo: logo.png
 social:
-  name: Songzi Vong
+  name: ""  # 이름
   links:
-    - https://twitter.com/vszhub
-    - https://github.com/vszhub
-google_site_verification: xxxxx
+    - https://github.com/iychoi0817
+# google_site_verification: xxxxx
 lang: en
 
 sass:
@@ -54,6 +53,6 @@ sass:
 
 # Specify the author for blog posts
 author:
-  name: Songzi Vong
-  url: https://github.com/vszhub/
-  email: vszhub@gmail.com
+  name: ""  # 이름 (글 작성자·하단 저작권 표시에 사용)
+  url: https://github.com/iychoi0817
+  # email: your@email.com
