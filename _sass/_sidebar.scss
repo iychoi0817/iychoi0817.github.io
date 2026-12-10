@@ -83,6 +83,38 @@
   }
 }
 
+// 다크/라이트 전환 버튼
+.theme-toggle {
+  margin-top: var(--spacer);
+  padding: .4em .9em;
+  font: inherit;
+  font-size: 90%;
+  color: inherit;
+  background: transparent;
+  border: 1px solid;
+  border-radius: 999px;
+  opacity: .85;
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    opacity: 1;
+    color: var(--link-hover-color);
+  }
+
+  .theme-toggle-icon {
+    margin-right: .35em;
+  }
+
+  // 지금 다크면 "라이트" 쪽을, 라이트면 "다크" 쪽을 보여준다
+  .theme-toggle-dark { display: none; }
+
+  [data-theme="light"] & {
+    .theme-toggle-light { display: none; }
+    .theme-toggle-dark { display: inline; }
+  }
+}
+
 @media (max-width: $md-width) {
   .avatar-image {
     width: 15%;

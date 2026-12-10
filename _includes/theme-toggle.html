@@ -1,0 +1,29 @@
+<!-- 다크/라이트 전환 버튼. 선택한 모드는 localStorage("theme")에 저장된다. -->
+<button type="button" class="theme-toggle" id="theme-toggle" aria-label="라이트 모드로 전환">
+  <span class="theme-toggle-light"><i class="fas fa-sun theme-toggle-icon"></i>라이트 모드</span>
+  <span class="theme-toggle-dark"><i class="fas fa-moon theme-toggle-icon"></i>다크 모드</span>
+</button>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('theme-toggle');
+
+    function updateLabel() {
+      var isLight = root.getAttribute('data-theme') === 'light';
+      button.setAttribute('aria-label', isLight ? '다크 모드로 전환' : '라이트 모드로 전환');
+    }
+
+    button.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      if (next === 'light') {
+        root.setAttribute('data-theme', 'light');
+      } else {
+        root.removeAttribute('data-theme');
+      }
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      updateLabel();
+    });
+
+    updateLabel();
+  })();
+</script>

@@ -6,6 +6,11 @@
   box-sizing: border-box;
 }
 
+// 전체 크기 기준. 제목·여백·사이드바가 모두 이 값에 비례한다 (브라우저 기본값 16px)
+html {
+  font-size: 14px;
+}
+
 body {
   margin: 0;
   font-family: var(--body-font);
@@ -65,11 +70,12 @@ thead th {
 
 mark {
   padding: .15rem;
-  background-color: var(--gray-200);
   border-radius: .125rem;
+  color: var(--surface-text-color);
+  background-color: var(--surface-color);
 
-  @media (prefers-color-scheme: dark) {
-    color: var(--gray-100);
-    background-color: var(--gray-700);
+  [data-theme="light"] & {
+    color: inherit;
+    background-color: var(--gray-200);
   }
 }

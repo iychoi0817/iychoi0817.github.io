@@ -27,7 +27,7 @@
   --yellow-100: #fff3bf;
 
   --body-font: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --body-font-size: 17px;
+  --body-font-size: 15px;  // 본문 글자 크기 (테마 기본값 17px)
   --body-line-height: 1.5;
   --body-color: var(--gray-700);
   --body-bg: #fff;
@@ -51,20 +51,53 @@
   --spacer-3: calc(var(--spacer) * 3);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --body-color: var(--gray-300);
-    --body-bg: var(--gray-800);
+// 다크모드가 기본. 시스템 설정과 관계없이 적용된다.
+// Claude 앱 다크모드 느낌: 따뜻한 회갈색 배경 + 아이보리 글자 + 차분한 하늘색 포인트
+:root {
+  color-scheme: dark;
 
-    --heading-color: #fff;
+  --body-color: #e5e3da;            // 본문 글자
+  --body-bg: #262624;               // 배경
 
-    --link-color: var(--blue-300);
-    --link-hover-color: var(--blue-400);
+  --heading-color: #faf9f5;         // 제목
 
-    --border-color: rgba(255,255,255,.15);
+  --link-color: #8ab4e6;            // 포인트 색 (차분한 하늘색)
+  --link-hover-color: #b0cdf0;
 
-    --code-bg: #282828;
-  }
+  --muted-color: #a6a39a;           // 날짜·보조 글자
+  --subtle-color: #8a877e;          // 인용문·페이지 이동
+
+  --surface-color: #30302e;         // 요약 박스·형광펜 배경
+  --surface-text-color: #f0eee6;
+
+  --border-color: rgba(222, 220, 209, .15);
+
+  --code-bg: #1f1e1d;               // 코드 블록 배경
+  --code-color: #c3b6e8;            // 인라인 코드 글자 (연보라)
+}
+
+// 라이트 모드: 사이드바의 전환 버튼을 누르면 <html data-theme="light">가 된다.
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --body-color: var(--gray-700);
+  --body-bg: #fff;
+
+  --heading-color: var(--gray-900);
+
+  --link-color: var(--blue);
+  --link-hover-color: #1c7ed6;
+
+  --muted-color: var(--gray-600);
+  --subtle-color: var(--gray-500);
+
+  --surface-color: var(--gray-100);
+  --surface-text-color: var(--gray-900);
+
+  --border-color: var(--gray-300);
+
+  --code-bg: #f1f3f5;
+  --code-color: var(--grape);
 }
 
 $sm-width: 35.5rem;

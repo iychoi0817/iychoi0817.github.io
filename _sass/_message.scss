@@ -6,12 +6,7 @@
 .message {
   padding: var(--spacer);
   margin-bottom: var(--spacer);
-  color: var(--gray-900);
-  background-color: var(--gray-100);
-
-  @media (prefers-color-scheme: dark) {
-    color: var(--gray-100);
-    background-color: var(--gray-700);
-  }
+  color: var(--surface-text-color);
+  background-color: var(--surface-color);
   border-radius: var(--border-radius);
 }

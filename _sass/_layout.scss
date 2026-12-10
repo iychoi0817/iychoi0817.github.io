@@ -2,6 +2,9 @@
 //
 // Styles for managing the structural hierarchy of the site.
 
+// 왼쪽 이미지(사이드바) 너비. 테마 기본값은 25%
+$sidebar-left-width: 20%;
+
 .container {
   padding: 0;
   margin: 0;
@@ -38,10 +41,12 @@ footer {
     padding-top: var(--spacer-3);
     padding-left: var(--spacer-3);
     padding-right: var(--spacer-3);
-    margin-left: 25%;
+    margin-left: $sidebar-left-width;
+    width: 100% - $sidebar-left-width;
   }
 
   .sidebar-left {
+    width: $sidebar-left-width;
     position: fixed;
     top: 0;
     bottom: 0;
@@ -53,6 +58,10 @@ footer {
 }
 
 @media (min-width: $lg-width) {
+  .content {
+    width: 75% - $sidebar-left-width;
+  }
+
   .sidebar-right {
     display: block;
   }
@@ -67,11 +76,5 @@ footer {
 @media (max-width: $md-width) {
   .content {
     width: 100%;
-  }
-}
-
-@media (min-width: $md-width) and (max-width: $lg-width) {
-  .content {
-    width: 75%;
   }
 }

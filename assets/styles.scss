@@ -31,9 +31,10 @@
 @import "toc";
 @import "alignment";
 
-@import "syntax-light";
-@media (prefers-color-scheme: dark) {
-  @import "syntax-dark";
+// 코드 하이라이트: 기본은 다크, 라이트 모드일 때만 라이트 색상
+@import "syntax-dark";
+[data-theme="light"] {
+  @import "syntax-light";
 }
 
 // Sass for creating the swatches

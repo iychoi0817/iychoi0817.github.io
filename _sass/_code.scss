@@ -12,6 +12,14 @@ code {
   font-size: 85%;
 }
 
+// 문장 중간의 `인라인 코드`
+:not(pre) > code {
+  padding: .1em .35em;
+  color: var(--code-color);
+  background-color: var(--surface-color);
+  border-radius: var(--border-radius);
+}
+
 pre {
   display: block;
   margin-top: 0;
